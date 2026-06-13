@@ -15,7 +15,7 @@ function App() {
       <Contact />
       <Footer />
       <header>
-        <h1>Hi, I'm Shanmukha</h1>
+        <h1>Hi, I'm Shanmukha Gowri Amarnath</h1>
         <p>Full Stack Developer | Portfolio</p>
       </header>
 
@@ -32,7 +32,7 @@ function App() {
 
         <section id="contact">
           <h2>Contact</h2>
-          <p>Email: yourname@example.com</p>
+          <p>Email: amarnathvavilala71@gmail.com</p>
         </section>
       </main>
 
